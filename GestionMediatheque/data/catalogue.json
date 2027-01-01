@@ -1,0 +1,1 @@
+[{"type":"livre","code":"DOC-0001","titre":"Livre Exemple","annee":2001,"auteur":"Auteur A","nbPages":320,"genre":"informatique"},{"type":"magazine","code":"DOC-0002","titre":"Magazine Exemple","annee":2020,"numero":45},{"type":"dvd","code":"DOC-0003","titre":"Film Exemple","annee":2015,"duree":110}]
